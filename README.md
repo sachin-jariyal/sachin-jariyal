@@ -26,7 +26,7 @@ Microservices · Distributed systems · Cloud · Systems design · Event-driven 
 
 | Role | Company | When | Where |
 | --- | --- | --- | --- |
-| Fullstack Engineer | [Apar Technologies](https://www.apartechnologies.com/) | Jun 2026 – Present | Singapore /  Remote |
+| Staff / Fullstack Engineer | [Apar Technologies](https://www.apartechnologies.com/) | Jun 2026 – Present | Singapore /  Remote |
 | Technical Lead | [Tata Consultancy Services](https://www.tcs.com/) | Nov 2022 – Jun 2026 | Hyderabad / Remote |
 | Assistant Consultant | [Tata Consultancy Services](https://www.tcs.com/) | Oct 2022 – Nov 2022 | Hyderabad / Remote |
 | Technical Lead | [Netsmartz](https://www.netsmartz.com/) | Sep 2020 – Sep 2022 | Chandigarh |
