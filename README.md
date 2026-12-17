@@ -11,8 +11,8 @@
 
 I'm Sachin, a Senior Staff Engineer at [Apar Technologies](https://www.apartechnologies.com/) (Singapore), with 12+ years scaling distributed, cloud-native systems. I design event-driven microservices, modernize monoliths into fault-tolerant async platforms, and lead engineering with a production-first approach.
 
-- Designed event-driven microservices handling **1M+ requests/day**
-- Reached **99.99% availability** through resilient architecture
+- Designing event-driven microservices handling **1M+ requests/day**
+- Maintained **99.9% availability** through resilient architecture
 - Cut latency **45%** through performance engineering
 - Modernized monoliths into fault-tolerant, asynchronous systems
 
@@ -48,7 +48,7 @@ Microservices · Distributed systems · Cloud · Systems design · Event-driven 
       <img src="https://github-readme-stats.vercel.app/api?username=sachin-jariyal&show_icons=true&theme=tokyonight&hide_border=true" alt="Sachin Jariyal GitHub stats" />
     </td>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sachin-jariyal&layout=compact&langs_count=20&theme=tokyonight&hide_border=true" alt="Sachin Jariyal most used languages" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sachin-jariyal&layout=compact&langs_count=21&theme=tokyonight&hide_border=true" alt="Sachin Jariyal most used languages" />
     </td>
   </tr>
 </table>
